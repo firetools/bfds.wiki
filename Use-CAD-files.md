@@ -13,7 +13,7 @@ There are many [natively supported formats](https://docs.blender.org/manual/en/l
 
 [Other formats](https://docs.blender.org/manual/en/3.2/addons/import_export/index.html) are supported by official addons.
 
-Even more formats are supported by unofficial addons, developed as external projects (as BFDS), for example [BIM IFC format for 3D architecture](https://blenderbim.org/).
+Even more formats are supported by unofficial addons, developed as external projects (as BFDS), for example [Bonsai BIM IFC format for 3D architecture](https://bonsaibim.org/).
 
 ## Importing Autocad DWG files?
 

@@ -3,6 +3,6 @@
 This is the wiki home page of *BFDS*, the open user interface for
 the [NIST Fire Dynamics Simulator (FDS)](https://pages.nist.gov/fds-smv/) solver.
 
-| [Ask a question on the <br>discussion group](https://groups.google.com/g/BFDS) | [Submit an <br>issue](https://github.com/firetools/bfds/issues) |
+| [Ask a question on the <br>discussion group](https://github.com/firetools/bfds/discussions) | [Submit an <br>issue](https://github.com/firetools/bfds/issues) |
 | :---: | :---: |
 

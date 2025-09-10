@@ -14,7 +14,7 @@ If your problem is still not solved, take time to prepare your question.
 A *simple example file* is worth a thousand words.
 Make sure your software is up to date.
 
-Only at this point [politely ask a question on the discussion group](https://groups.google.com/g/bfds)
+Only at this point [politely ask a question on the discussion group](https://github.com/firetools/bfds/discussions)
 to the BFDS Community of unpaid volunteers.
 Keep in mind that no one has the full time job of providing user support.
 

@@ -13,7 +13,7 @@
 * [Geometries](Geometries)
 * [Boundary conditions](Boundary-conditions)
 * [Organize your cases](Organize-cases)
-* [Copy parameters](Copy-params)
+* [Copy parameters](Copy-parameters)
 * [Run FDS and Smokeview](Run-FDS)
 * [Domain and parallel computation](Domain)
 * [Use CAD files](Use-CAD-files) :wrench:

@@ -1,4 +1,4 @@
-> :information_source: Updated to BFDS 6.0.x
+> :information_source: Updated to BFDS 7.0.x
 
 This wiki page guides the new user to a quick overview on how to use BFDS.
 
