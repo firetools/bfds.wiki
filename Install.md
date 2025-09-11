@@ -1,4 +1,4 @@
-> :information_source: Updated to BFDS 7.0.x
+> :warning: Needs update for BFDS 7.0.x
 
 This wiki page describes how to set up your BFDS installation.
 
@@ -23,17 +23,16 @@ To begin using this plugin, you need to download, install, and enable the latest
 
 ### Step 1: Download the plugin
 
-Go to the [release page](https://github.com/firetools/bfds/releases)
+Go to the the [release page](https://github.com/firetools/bfds/releases)
 and click on the `bfds.zip` package of the latest stable release.
 
 The release zipped file is downloaded to your computer.
-
-![](p/prefs-addons-bf-download.png)
 
 ### Step 2: Install and enable the addon
 
 To install the just downloaded release:
  * launch Blender;
+
  * open the `Preferences` panel by selecting `Edit > Preferences` in the main menu;
  * select the `Add-ons` section in the `Preferences` panel;
  * click on the `Install` button and use the file browser to select the `bfds.zip` you downloaded in the previous step;
