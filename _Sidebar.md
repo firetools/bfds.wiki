@@ -30,3 +30,4 @@
 
 * [Hidden settings](Hidden-settings)
 * [Scripting](Scripting) :wrench:
+* [Testing](Dev-testing) :wrench:

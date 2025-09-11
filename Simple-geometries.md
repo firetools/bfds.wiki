@@ -1,4 +1,4 @@
-> :information_source: Work in progress
+> :information_source: Updated to BFDS 7.0.x
 
 This wiki page explains how the geometries of a `Blender Object`
 are exported to the FDS *geometric* namelists.
