@@ -6,7 +6,7 @@ It also specifies the *required* software version for:
 
 ***
 
-## 2025-09-12: [BFDS 7.0.0-beta4](https://github.com/firetools/bfds/releases/tag/v7.0.0-beta4)
+## 2025-?-?: [BFDS 7.0.0-beta4](https://github.com/firetools/bfds/releases/tag/v7.0.0-beta4)
 
 A new beta release is out.
 
