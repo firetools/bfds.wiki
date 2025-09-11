@@ -6,19 +6,25 @@ It also specifies the *required* software version for:
 
 ***
 
-## Now: [BFDS dev](https://github.com/firetools/bfds/archive/refs/heads/master.zip)
+## 2025-09-12: [BlenderFDS 7.0.0](https://github.com/firetools/bfds/releases/tag/v7.0.0-beta4)
 
-This is a placeholder for the **current** development version.
-This version is *not recommended* for production use, as it is may be unstable.
+A new beta release is out.
 
 | Tool | Required version |
 | :--- | ---: |
-| Blender | [dev](https://builder.blender.org/download/daily/) |
-| FDS  | [dev](https://github.com/firemodels/fds) |
+| Blender | [4.5.x LTS](https://www.blender.org/download/) |
+| FDS  | [6.10.x](https://pages.nist.gov/fds-smv/) |
 
 ### What's new
 
-No new features, now working on the wiki documentation.
+#### Support for the new Blender Extensions framework
+
+* From BlenderFDS to BFDS name change, due to new Blender project terms.
+* Support for the new https://extensions.blender.org/ platform. The BFDS code is currently [under review](https://extensions.blender.org/approval-queue/bfds/) of Blender developers for possible approval.
+
+#### New website: https://firetools.org
+
+#### Improved documentation
 
 ***
 
