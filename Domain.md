@@ -23,7 +23,7 @@ of the flow dynamics.
 
 The computational domain can consist of more than one computational `MESH`,
 usually connected, although this is not required.
-The order in which these `MESH` lines are entered in the input file matters.
+The order in which these `MESH` lines are entered in the input file is important.
 
 Furthermore, to run FDS in parallel, you must break up the computational
 domain into multiple `MESH` volumes so that the workload can
@@ -33,13 +33,13 @@ See the [FDS documentation](https://pages.nist.gov/fds-smv/manuals.html) for fur
 
 ## Configure a `MESH`
 
-As it happens for the other namelists, the configuration of the `MESH` namelist is done
-from the related `Properties` panel.
+As with other namelists, the configuration of the `MESH` namelist is done
+in the related `Properties` panel.
 
 ![](p/props-ob-mesh.png)
 
 For example, the `Blender Object` named *Domain* configured
-as in the above picture is exported like this:
+as shown in the above picture is exported like this:
 
 ```fortran
 --- Computational domain | MPI Processes: 1 | MESH Qty: 1 | Cell Qty: 12000
@@ -58,22 +58,22 @@ The `MESH` is subdivided into uniform cells via the parameter `IJK`.
 In the previous example, that `MESH` is divided into 12000 cells.
 
 BFDS shows some diagnostic information on the `MESH` namelist:
-the total cell quantities, the cell size, the aspect of the cell,
+the total cell quantities, the cell size, the aspect ratio of the cell,
 and the respect of the Poisson constraint for `IJK` values.
 The information is also saved to your FDS case when exporting.
 
 It is best if the cells resemble cubes; that is, the length,
 width and height of the cells ought to be roughly the same.
 The *aspect* is the maximum ratio between cell sizes,
-ans should never be larger than 2.
+and should never be larger than 2.
 
 The sidebar panel for `MESH` namelists offers two operators for setting
-the cell sizes. The first one assists the user in setting the cell size
+the cell sizes. The first one assists you in setting the cell size
 according to the hypothesis and calculations of the
 [NUREG 1824](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr1824/index.html).
 The results are saved to the `Free Text`, too, for your reference.
-The second one helps you translating the desired cell size to the
-`IJK` values that are closer to your choice. 
+The second one helps you convert the desired cell size to the
+closest possible `IJK`. 
 
 ![](p/3dview-sidebar-mesh.png)
 
@@ -81,13 +81,13 @@ The second one helps you translating the desired cell size to the
 
 The `MESH` properties panel also allows splitting the `MESH` along the axis,
 duly conserving the cell size you previously set, and evenly dividing the cells.
-If the number of cells along the splitted axis cannot be exactly divided (eg. 10 cells splitted in 3 distinct parts),
+If the number of cells along the splitted axis cannot be exactly divided (eg. 10 cells split into 3 distinct parts),
 BFDS distributes the remaining cells between the splits.
 
 ![](p/props-ob-mesh-split.png)
 
 For example, the `Blender Object` named *Domain* configured
-as in the above picture is exported like this:
+as shown in the above picture is exported like this:
 
 ```fortran
 --- Computational domain | MPI Processes: 1 | MESH Qty: 3 | Cell Qty: 12000
@@ -109,15 +109,15 @@ Cell Qty: 4000 | Size: 0.200·0.200·0.150m | Aspect: 1.3 | Poisson: Yes
 
 ## Multiply a `MESH`
 
-A `MULT` namelist panel is proposed at the bottom side of the `MESH` panel.
-When toggled, this panel builds an array of `MESH` namelists in a regular pattern.
-BFDS uses the same exact parameters and logic as the FDS `MULT` namelist.
-See the relevant chapter of the [FDS User's Guide]() for the details.
+A `MULT` namelist panel is available at the bottom side of the `MESH` panel.
+When enabled, this panel builds an array of `MESH` namelists in a regular pattern.
+BFDS uses the same parameters and logic as the FDS `MULT` namelist.
+See the relevant chapter of the [FDS User's Guide](https://pages.nist.gov/fds-smv/manuals.html) for the details.
 
 ![](p/props-ob-mesh-mult.png)
 
 For example, the `Blender Object` named *Domain* configured
-as in the above picture is exported like this:
+as shown in the above picture is exported like this:
 
 ```fortran
 --- Computational domain | MPI Processes: 1 | MESH Qty: 6 | Cell Qty: 72000
@@ -147,12 +147,12 @@ Cell Qty: 12000 | Size: 0.200·0.200·0.150m | Aspect: 1.3 | Poisson: Yes
 
 > Note that BFDS does not insert an explicit `MULT` namelist,
 > because having the full list of generated `MESH` instances in the FDS case
-> allows assigning each `MESH` namelist to a specific `MPI_PROCESS` for well balanced parallel calculations.
+> allows assigning each `MESH` namelist to a specific `MPI_PROCESS` for well-balanced parallel calculations.
 > See later on on this page for a discussion on the topic.
 
 ## Multiply and split combined
 
-Of course, you can combine both splitting and multipling to obtain an array of splitted `MESH` instances.
+Of course, you can combine both splitting and multiplying to obtain an array of splitted `MESH` instances.
 
 ![](p/3dview-mesh-split-mult.png)
 
@@ -164,23 +164,23 @@ The *fine* cells of the same `MESH` should always completely cover each *coarse*
 
 ![](p/3dview-sidebar-mesh-alignment.png)
 
-The `MESH` instances generated by BFDS by splitting or multipling
+The `MESH` instances generated by BFDS by splitting or multiplying
 the same `Blender Object` are always correctly aligned.
 
 But if you need to align `MESH` namelists generated from different `Objects`,
 BFDS offers an `Align To` operator in the sidebar,
-that aligns the currently selected `MESH` to a reference one,
+which aligns the currently selected `MESH` to a reference one,
 by moving and resizing the selected `MESH` and updating its cell size, when needed.
-The alignment is performed only if they share common borders or the border is at snapping distance.
+The alignment is performed only if they share common borders or if the border is at snapping distance.
 
 The current FDS constraints make the alignment not always possible.
 The operator tries to conserve as much as possible the *overall size*
-and the *cell size* of the reference `MESH`, too, but you can choose to
-allow updating those sizes, too.
+and the *cell size* of the reference `MESH`, but you can choose to
+allow updating those sizes.
 
 ![](p/3dview-sidebar-mesh.png)
 
-> If you would like to have FDS check the alignment without running the full case,
+> If you would like FDS to check the alignment without running the full case,
 > set the parameter `CHECK_MESH_ALIGNMENT=T` to any `MESH` line.
 > If the job stops with no errors, the meshes obey the alignment rules.
 > This check can sometimes take a few tens of seconds,
@@ -189,7 +189,7 @@ allow updating those sizes, too.
 
 ## Parallel calculations
 
-If you switch on the `MPI_PROCESS` parameter in the `FDS Case Config` panel
+If you enable the `MPI_PROCESS` parameter in the `FDS Case Config` panel
 and set the number of processes you wish to dedicate to the FDS run,
 all the `MESH` lines of your FDS cases will have the `MPI_PROCESS` number assigned.
 
@@ -197,10 +197,10 @@ all the `MESH` lines of your FDS cases will have the `MPI_PROCESS` number assign
 
 BFDS tries to evenly distribute the load between the MPI processes, as much as possible.
 By using a simple [first-fit bin pack algorithm](https://en.wikipedia.org/wiki/First-fit_bin_packing)
-the `MESH` lines are assigned to the available MPI processes, according to their cell quantity.
+the `MESH` lines are assigned to the available MPI processes, according to their cell count.
 
 The following picture shows an example of the algorithm sorting the `MESH` instances
-by cell quantity (colored boxes) and evenly distributing them on the 4 processes.
+by cell quantity (colored boxes) and evenly distributing them over 4 processes.
 
 ![](p/props-sc-config-mpi-binpack.png)
 

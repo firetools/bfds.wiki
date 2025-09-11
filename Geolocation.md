@@ -13,7 +13,7 @@ FDS `MISC` namelist has specific parameters to reference the geographic location
 * `ORIGIN_LON` and `ORIGIN_LAT` set the geographic coordinates (longitude and latitude) in decimal degrees, in a WGS84 (World Geodetic System 1984) 2D coordinate reference system (CRS) of the world surface;
 * `NORTH BEARING` specifies the North bearing in decimal degrees of the y-axis of the FDS absolute reference system for the domain. In general it is 0 degrees, as the y-axis is aligned with the geographic North.
 
-FDS does not use those numbers, these are only useful when interfacing with pre or post-processing tools
+FDS does not currently use those numbers, these are only useful when interfacing with pre or post-processing tools
 as qgis2fds and BFDS.
 
 > You can easily find the geographic coordinates of the point where you are now with any GPS device, as your mobile phone.

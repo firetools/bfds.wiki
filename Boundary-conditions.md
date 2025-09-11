@@ -20,9 +20,9 @@ When looking at the list of the material slots, the currently selected slot sets
 As with all Blender data-blocks, even `Blender Material` data-blocks can be shared
 between objects and `.blend` files.
 
-BFDS uses those same materials to define the boundary conditions,
-both exporting/importing the related `SURF` namelists,
-and appling them to certain namelists with the `SURF_ID` parameter.
+BFDS uses those same materials to define the boundary conditions, by:
+- exporting/importing the corresponding `SURF` namelists, and  
+- applying them to specific namelists through the `SURF_ID` parameter.
 
 ## Setting the boundary condition of `OBST` and `VENT` namelists
 
@@ -50,19 +50,19 @@ add one or more `VENTs` over the appropriate faces.
 
 ## Setting the boundary conditions of `GEOM` namelists
 
-The `GEOM` geometric namelist extends the traditional `OBST` box-shaped obstacle
-to a generic-shaped obstacle in the fluid domain, as shown in the [Geometries wiki page](Geometries).
+The `GEOM` geometric namelist extends the traditional box-shaped `OBST` obstacle
+to a free-form obstacle in the fluid domain, as explained in the [Geometries wiki page](Geometries).
 
-A different boundary condition can be assigned to each face of the triangulated surface.
+With `GEOM`, you can assign different boundary conditions to each face of the triangulated surface.
 The available boundary conditions are linked into the `GEOM` line by the `SURF_ID` parameter.
-Then they are assigned to each face by an index in the `FACES` parameter.
+and then applied to each face through an index in the `FACES` parameter.
 See the [FDS User's Guide](https://pages.nist.gov/fds-smv/manuals.html) for further details.
 
-BFDS can export/import the index pointing to the right `SURF` namelist for each face.
+BFDS exports/imports these indices so each face is assigned to the right boundary condition from `SURF` namelists.
 
-In the case of `GEOMs`, you can add as many boundary conditions as you like to the object
-by adding `Blender Material` data-blocks to its `Material slots`,
-and then assign those boundary conditions to each of the faces of the object shape.
+To add multiple boundary conditions to a GEOM object:
+- add several `Blender Material` data-blocks to its `Material slots`,
+- then assign each material to selected faces of the object’s shape.
 
 ![](p/props-ma-slots.png)
 
@@ -83,12 +83,14 @@ Here is an example of the exported FDS namelists:
 When saving, Blender removes unused datablocks.
 So if the `Blender Material` that exports a certain `SURF` namelist is not referenced
 by any `Blender Object` it is automatically purged.
-You can prevent its removal by setting the `Fake User` shield in the `Material Property` tab.
+
+To prevent this, enable the `Fake User` shield in the `Material Property` tab.
 
 ![](p/props-ma-surf-fake_user.png)
 
-> See the following [page](https://docs.blender.org/manual/en/3.2/render/materials/assignment.html?highlight=material%20fake%20user#deleting-a-material) of the Blender docs for further details.
+> See the following [page](https://docs.blender.org/manual/en/3.2/render/materials/assignment.html?highlight=material%20fake%20user#deleting-a-material) of the Blender manual for further details.
 
-<!--
+
 ## Copying FDS parameters to a new boundary condition
--->
+
+See [this page](Copy-parameters) for a detailed explanation.

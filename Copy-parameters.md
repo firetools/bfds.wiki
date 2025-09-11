@@ -18,7 +18,7 @@ First, make sure Blender is in `Object Mode`. Switch from `Edit Mode` if needed.
 
 Then:
 1. select the reference object, making it the *active* one;
-1. add the destination objects to the selection by `Shift+cliking` them in the `Outliner Panel` or the `3DView`;
+1. add the destination objects to the selection by `Shift+cliking` them in the `Outliner` or in the `3DView` editor;
 1. open the reference object's `Properties` panel, and click the `Copy To` button at the top.
 
 ![](p/props-ob-copyto.png)
@@ -51,5 +51,6 @@ The FDS case configuration and all related namelists are copied and applied to t
 
 ## Duplicate Blender entities
 
-If you duplicate any Blender entity, all its FDS parameters are copied, too.
+Instead of copying the parameters from a reference Blender entity to an existing one,
+you can simply duplicate the reference entity: its FDS parameters will be copied automatically.
 
