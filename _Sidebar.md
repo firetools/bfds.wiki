@@ -10,7 +10,8 @@
 ### Learn
 
 * [FAQ](FAQ)
-* [Geometries](Geometries)
+* [Simple geometries](Simple-geometries)
+* [Complex geometries](Complex-geometries)
 * [Boundary conditions](Boundary-conditions)
 * [Organize your cases](Organize-cases)
 * [Copy parameters](Copy-parameters)
