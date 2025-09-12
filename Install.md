@@ -18,7 +18,7 @@ as explained in the relevant [Blender documentation](https://docs.blender.org/ma
 
 Being so specific in scope, the BFDS add-on is [not yet](https://extensions.blender.org/approval-queue/bfds/) distributed as an official Blender addon. To begin using it, you need to download, install, and enable the latest released version, as described in the following paragraphs.
 
-> BFDS could one day be included into the [Blender Extensions] portal,
+> BFDS could one day be included into the [Blender Extensions](https://extensions.blender.org/) portal,
 > the online directory of free and Open Source extensions for Blender.
 > The approval process is [currently ongoing](https://extensions.blender.org/approval-queue/bfds/). 
 
