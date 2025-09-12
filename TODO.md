@@ -1,21 +1,19 @@
-Change discussion group
-Change release notes
-Change install and upgrade
-
-Change website to firetools.org
-Link blenderfds to firetools
+Check link to discussion group, release notes, install and upgrade
+Point blenderfds to firetools.org
 
 Prepare issue templates
-Merge dev
-Fix qgis2fds webpage
-
-Bump version number
 Release
 
 Add FDS, smokeview, CFAST EGRESS to firetools FDSreader FDS manual wiki
-Check external links in wiki
 
-fix run fds, no more terminal
+Fix run fds, no more terminal
 
-remove
-https://groups.google.com/g/bfds
+inform the users of BFDS and close: https://groups.google.com/g/bfds
+
+update bfds install
+
+See booltool from Nika
+manual_map: 
+bpy.utils.register_manual_map(bool_tool_manual_map)
+__init__.py import importlib
+versioning

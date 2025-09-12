@@ -10,13 +10,13 @@ This wiki page describes how to set up your BFDS installation.
 ## Requirements
 
 First, take a look at the [Release notes](Release-notes) page to get the *required* software versions for:
- * the [Blender application](https://www.blender.org/) hosting the BFDS addon, other versions may not work;
+ * the [Blender application](https://www.blender.org/) hosting the BFDS add-on, other versions may not work;
  * the target [NIST FDS](https://pages.nist.gov/fds-smv/) solver, other versions may fail to read the exported cases.
 
 Then, install the required version of [Blender](https://www.blender.org/) on your computer,
 as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/install/index.html).
 
-Being so specific in scope, the BFDS add-on is [not yet](https://extensions.blender.org/approval-queue/bfds/) distributed as an official Blender addon. To begin using it, you need to download, install, and enable the latest released version, as described in the following paragraphs.
+Being so specific in scope, the BFDS add-on is [not yet](https://extensions.blender.org/approval-queue/bfds/) distributed as an official Blender add-on. To begin using it, you need to download, install, and enable the latest released version, as described in the following paragraphs.
 
 > BFDS could one day be included into the [Blender Extensions](https://extensions.blender.org/) portal,
 > the online directory of free and Open Source extensions for Blender.
@@ -63,7 +63,7 @@ and download the most recent `bfds-x.x.x.zip` package on the right side of the p
 
 ## Upgrade from a file
 
-Use the same procedure as [installing]((#install-from-a-file).
+Use the same procedure as [installing](#install-from-a-file).
 
 > Do not forget the post-install setup step,
 > if you want to enjoy the updated BFDS default settings.
@@ -75,7 +75,7 @@ If you want to stay on the edge of development to test brand new features,
 instead of installing a stable release, you can clone
 the [`firetools/bfds` repository](https://github.com/firetools/bfds) on your computer.
 
-Then link the `bfds/source` folder to your local Blender addons folder.
+Then link the `bfds/source` folder to your local Blender add-ons folder.
 The linked folder should be renamed from `source` to `bfds`.
 
 Blender has a built-in shortcut to jump straight into the local add-ons folder. Here’s how:

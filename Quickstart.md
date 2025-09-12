@@ -10,8 +10,8 @@ This wiki page guides the new user to a quick overview on how to use BFDS.
 
 Before starting, here are some basic requirements.
 
-You should already have the right version of the [Blender](https://www.blender.org/) application installed on your computer,
-and the [BFDS](https://github.com/firetools/bfds) addon enabled.
+You should already have the right version of the [Blender](https://www.blender.org/) application
+installed on your computer, and the BFDS add-on enabled.
 
 > If not, the [Install](Install) wiki page explains how to do that.
 
@@ -44,7 +44,7 @@ So, let's start!
 ## Step 1: Open Blender
 
 Open the Blender application.
-After [installing and configuring](Install) the BFDS addon this is what you should expect.
+After [installing and configuring](Install) the BFDS add-on this is what you should expect.
 
 ![](p/full-initial.png)
 
@@ -52,7 +52,7 @@ After [installing and configuring](Install) the BFDS addon this is what you shou
 
 Before going on, I am showing you where to find the general BFDS settings.
 Select `Edit > Preferences` in the main menu and the preferences panel opens up.
-Then click on the `Add-ons` tab on the left, and find the BFDS addon preferences panel.
+Then click on the `Add-ons` tab on the left, and find the BFDS add-on preferences panel.
 If you hover your cursor over any of the settings, an help popup appears providing an explanation message.
 This is also true for any other BFDS user interface widget.
 
