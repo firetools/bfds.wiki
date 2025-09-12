@@ -25,6 +25,8 @@ Then:
 
 After confirmation, the FDS namelist of the *active* object is copied and applied to all the *selected* objects. The names of the destination objects remains unchanged.
 
+![](p/props-ob-copyto-screencast.gif)
+
 > To learn more on Blender modes, see [this page](https://docs.blender.org/manual/en/latest/editors/3dview/modes.html) of the Blender manual.
 
 > For the difference between *active* and *selected* objects, see [this page](https://docs.blender.org/manual/en/latest/scene_layout/object/selecting.html).
