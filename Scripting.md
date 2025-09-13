@@ -5,7 +5,7 @@ in Blender.
 
 * [Introduction](#introduction)
 * [Create a cube](#create-a-cube)
-* [Name the FDS case](#name-the-fds-case)
+* [Name the FDS case](#update-the-name-of-the-fds-case)
 * [Set a `GEOM` namelist](#set-a-geom-namelist)
 * [Set a `MESH` namelist](#set-a-mesh-namelist)
 * [Discover BFDS properties and operators](#discover-bfds-properties-and-operators)
@@ -41,8 +41,6 @@ You’ll see a `Text Editor`, a `Python Console`, and an `Info` panel.
 
 In the Text Editor, click `New` to create a blank script file.
 
-![](p/scripting.png)
-
 Paste the example code below and run the script by clicking the `Run Script` button,
 the play icon in the text editor header.
 
@@ -74,7 +72,9 @@ Try running the script multiple times and observe how the scene is reset and reb
 * Modify the location, for example `(2, 0, 0)` to shift it along the X-axis.
 * Rename it by editing `MyCube`.
 
-## Name the FDS case
+![](p/scripting.png)
+
+## Update the name of the FDS case
 
 Add the following lines to the previous script:
 
@@ -86,7 +86,7 @@ sc = context.scene
 sc.name = "test_case"
 ```
 
-If you run the script, you discover that the `Blender Scene` has been updated.
+If you run the script, you discover that the `Blender Scene` name has been updated.
 
 ## Set a `GEOM` namelist
 
@@ -131,10 +131,11 @@ If you browse, to the working directory where you saved the blend file, you will
 
 ## Set a `MESH` namelist
 
-The FDS case as it is will not run, because it has no `MESH` domain.
+The exported FDS case, as it is now, will not run in FDS,
+because it has no `MESH` domain.
 So let's add it.
 
-Insert the following code to the previous script.
+Append the following code to the previous script.
 
 ```python
 # Create another cube
@@ -193,7 +194,7 @@ The tooltip will show:
 
 ### Python console 
 
-In the Scripting workspace, open the `Python Console`.
+In the `Scripting` workspace, open the `Python Console`.
 
 You can test Python commands interactively.
 Use Tab completion to explore available properties. For example, by typing `bpy.context.` and pressing the `Tab` key shows all possible options.
