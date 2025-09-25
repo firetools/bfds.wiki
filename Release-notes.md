@@ -6,9 +6,9 @@ It also specifies the *required* software version for:
 
 ***
 
-## 2025-?-?: [BFDS 7.0.0-beta.4](https://github.com/firetools/bfds/releases/tag/v7.0.0-beta.4)
+## 2025-09-25: [BFDS 7.0.0](https://github.com/firetools/bfds/releases/tag/v7.0.0)
 
-A new beta release is out.
+A new major release is out.
 
 | Tool | Required version |
 | :--- | ---: |
@@ -19,12 +19,14 @@ A new beta release is out.
 
 #### Support for the new Blender Extensions framework
 
-* Project name change, from BlenderFDS to BFDS, due to new Blender project terms.
+* Project name change, from BlenderFDS to BFDS, due to Blender new project terms.
 * Support for the new https://extensions.blender.org/ platform. The BFDS code is currently [under review](https://extensions.blender.org/approval-queue/bfds/) of Blender developers for possible approval.
 
 #### New website: https://firetools.org
 
-#### Improved documentation
+#### Improved documentation:
+- [copy parameters](https://github.com/firetools/bfds/wiki/Copy-parameters),
+- [scripting](https://github.com/firetools/bfds/wiki/Scripting)
 
 ***
 
