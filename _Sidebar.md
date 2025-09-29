@@ -28,6 +28,7 @@
 
 ### Develop
 
-* [Hidden settings](Hidden-settings)
-* [Scripting](Scripting) :wrench:
-* [Testing](Dev-testing) :wrench:
+* [Hidden settings](Dev-Hidden-settings)
+* [Scripting](Dev-Scripting)
+* [Code doc](Dev-Doc) :wrench:
+* [Testing](Dev-Testing) :wrench:
