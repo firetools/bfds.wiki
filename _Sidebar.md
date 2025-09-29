@@ -30,5 +30,5 @@
 
 * [Hidden settings](Dev-Hidden-settings)
 * [Scripting](Dev-Scripting)
-* [Code doc](Dev-Doc) :wrench:
+* [Code doc](Dev-Code-doc) :wrench:
 * [Testing](Dev-Testing) :wrench:
