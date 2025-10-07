@@ -59,3 +59,17 @@ You can assign the `XB` property to one IFC item and use the BFDS [`Copy to` ope
 After mapping the relevant IFC items to the FDS namelists, you can export and run your case.
 
 You can check the final geometry by running the FDS scenario and opening the output file in Smokeview from BFDS.
+
+## FAQ
+
+### Can I import Revit files directly?
+
+Export from Revit to IFC first, then follow this guide.
+
+### Can I keep BIM metadata in FDS?
+
+FDS uses geometric and surface definitions. Use the metadata to define a suitable SURF for your FDS simulation. The original metadata will not be used by FDS. You can remove it, or you can leave it as commented FDS code.
+
+### Does this workflow support multi‑storey models?
+
+Yes. Consider separate domains per level if the full model is heavy. You can export level by level or create multiple MESH blocks.
