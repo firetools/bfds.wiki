@@ -18,6 +18,7 @@
 * [Run FDS and Smokeview](Run-FDS)
 * [Domain and parallel computation](Domain)
 * [Use CAD files](Use-CAD-files) :wrench:
+* [Use BIM files](Use-BIM-files) :wrench:
 * [Use laser scans](Use-scans) :wrench:
 * [Geolocation](Geolocation)
 * [External resources](Resources)

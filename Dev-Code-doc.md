@@ -8,6 +8,34 @@ This wiki page documents the BFDS properties and operators for scripting purpose
 
 FIXME 
 
+## Extension of Blender datatypes
+
+BFDS extends the `Scene`, `Collection`, `Object`, and `Material` datatypes from Blender, by adding some methods.
+
+### Blender Scene
+
+The scene instance has several additional BFDS methods.
+You can read all of them in the `source\lang\bf_scene` source file.
+In particular:
+
+- `to_fds(context, full=False, save=False)`: return the FDS formatted string, with:
+ - `context`: the Blender context.
+ - `full`: if True, return the full FDS case.
+ - `save`: if True, save to disk in `self.bf_config_directory`.
+- `from_fds(context, filepath=None, f90_namelists=None)`: import an fds case from a filepath or a FDS formatted string, with:
+ - `context`: the Blender context.
+ - `filepath`: filepath of FDS case to be imported.
+ - `f90_namelists`: FDS formatted string of namelists.
+
+For example, from the Python console, you can obtain the current `Blender Scene` and import an FDS code snippet into your current case like this:
+
+```python
+import bpy
+bpy.context.scene.from_fds(context, f90_namelist="&TIME T_END=10. /")
+```
+
+### Blender Object
+
 ## BFDS Properties
 
 Here is a list of all the BFDS properties.
