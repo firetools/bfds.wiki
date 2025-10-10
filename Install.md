@@ -3,6 +3,7 @@
 This wiki page describes how to set up your BFDS installation.
 
  * [Requirements](#requirements)
+ * [Install from Blender Extensions portal](#install-from-blender-extensions-portal)
  * [Install from a file](#install-from-a-file)
  * [Upgrade from a file](#upgrade-from-a-file)
  * [Install a *development* version](#install-a-development-version)
@@ -21,6 +22,8 @@ as explained in the relevant [Blender documentation](https://docs.blender.org/ma
 
 ## Install from Blender Extensions portal
 
+This is the **best and easiest** way to install BFDS.
+
 ### Step 1: Install setup
 
 1. Open Blender and go to `Edit > Preferences`.
@@ -35,18 +38,19 @@ as explained in the relevant [Blender documentation](https://docs.blender.org/ma
 1. In the same Preferences window, select the `Add-ons` tab on the left.
 1. Search for `BFDS`.
 1. Click the `>` button to expand the BFDS preferences panel.
-1. Click on the `Load Default BFDS Settings` button to complete the setup. The default BFDS startup file is loaded, and the external commands for your platform updated. 
-1. When you’re done configuring, click `Save Preferences` button at the bottom left of the `Preferences` window.
-
-> This ensures your BFDS setup will persist the next time you start Blender.
+1. Click on the `Load Default BFDS Settings` button to complete the setup. The default BFDS startup file is loaded, and the external commands for your platform updated.
 
 ![](p/prefs-addons-bf-postinstall.png)
 
-That’s it! BFDS is ready to use for creating and editing NIST FDS cases directly inside Blender.
+Blender will keep BFDS automatically updated.
 
-BFDS is automatically updated by Blender itself.
+> You should now see BFDS panels available in Blender.
+> If the add-on does not activate, check the console window for any errors that may have occurred.
+> In this case, please file an issue on the [issue tracker](https://github.com/firetools/bfds/issues).
 
 ## Install from a file
+
+This way to install BFDS is not recommended, better use the [Blender Extensions portal](#install-from-blender-extensions-portal).
 
 ### Step 1: Download the add-on package
 
@@ -84,10 +88,6 @@ Perform the [Post-install setup](#step-2-post-install-setup) of the previous par
 BFDS is ready to use for creating and editing NIST FDS cases directly inside Blender.
 
 Beware that, in this case, BFDS is **not** automatically updated by Blender itself.
-
-## Upgrade from a file
-
-Use the same procedure as [installing](#install-from-a-file).
 
 > Do not forget the post-install setup step,
 > if you want to enjoy the updated BFDS default settings.
