@@ -16,11 +16,35 @@ First, take a look at the [Release notes](Release-notes) page to get the *requir
 Then, install the required version of [Blender](https://www.blender.org/) on your computer,
 as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/install/index.html).
 
-Being so specific in scope, the BFDS add-on is [not yet](https://extensions.blender.org/approval-queue/bfds/) distributed as an official Blender add-on. To begin using it, you need to download, install, and enable the latest released version, as described in the following paragraphs.
-
-> BFDS could one day be included into the [Blender Extensions](https://extensions.blender.org/) portal,
+> BFDS is now included into the [Blender Extensions](https://extensions.blender.org/add-ons/bfds/) portal,
 > the online directory of free and Open Source extensions for Blender.
-> The approval process is [currently ongoing](https://extensions.blender.org/approval-queue/bfds/). 
+
+## Install from Blender Extensions portal
+
+### Step 1: Install setup
+
+1. Open Blender and go to `Edit > Preferences`.
+1. In the Preferences window, select the `Get Extensions` tab on the left, and wait for the repository update.
+1. Use the search bar to find `BFDS`.
+1. Click the `Install` button and Blender will automatically download and enable the BFDS add-on.
+
+![](p/prefs-extensions-bf-install.png)
+
+### Step 2: Post-install setup
+
+1. In the same Preferences window, select the `Add-ons` tab on the left.
+1. Search for `BFDS`.
+1. Click the `>` button to expand the BFDS preferences panel.
+1. Click on the `Load Default BFDS Settings` button to complete the setup. The default BFDS startup file is loaded, and the external commands for your platform updated. 
+1. When you’re done configuring, click `Save Preferences` button at the bottom left of the `Preferences` window.
+
+> This ensures your BFDS setup will persist the next time you start Blender.
+
+![](p/prefs-addons-bf-postinstall.png)
+
+That’s it! BFDS is ready to use for creating and editing NIST FDS cases directly inside Blender.
+
+BFDS is automatically updated by Blender itself.
 
 ## Install from a file
 
@@ -53,13 +77,13 @@ and download the most recent `bfds-x.x.x.zip` package on the right side of the p
 
 ### Step 4: Post-install setup
 
-1. In the same `Add-ons` section, click the `>` button to expand the BFDS preferences panel.
-1. Click on the `Load Default BFDS Settings` button to complete the setup. The default BFDS startup file is loaded, and the external commands for your platform updated. 
-1. When you’re done configuring, click `Save Preferences` button at the bottom left of the `Preferences` window.
-
-> This ensures your BFDS setup will persist the next time you start Blender.
+Perform the [Post-install setup](#step-2-post-install-setup) of the previous paragraph.
 
 ![](p/prefs-addons-bf-postinstall.png)
+
+BFDS is ready to use for creating and editing NIST FDS cases directly inside Blender.
+
+Beware that, in this case, BFDS is **not** automatically updated by Blender itself.
 
 ## Upgrade from a file
 
