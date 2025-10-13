@@ -17,14 +17,14 @@ First, take a look at the [Release notes](Release-notes) page to get the *requir
 Then, install the required version of [Blender](https://www.blender.org/) on your computer,
 as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/install/index.html).
 
-> BFDS is now included into the [Blender Extensions](https://extensions.blender.org/add-ons/bfds/) portal,
-> the online directory of free and Open Source extensions for Blender.
+If you already have a previous version of the BlenderFDS add-on installed, you shall **remove it** to avoid any likely conflict.
 
 ## Install from Blender Extensions portal
 
-This is the **best and easiest** way to install BFDS.
+As BFDS is now included into the [Blender Extensions](https://extensions.blender.org/add-ons/bfds/) portal,
+the online directory of free and Open Source extensions for Blender, this is the **best and easiest** way to install BFDS.
 
-Here is a Prof. Rino’s [video tutorial](https://youtu.be/uLdMUMI9uqM?si=qjPnlpRGKkgeoIxl).
+Here is a Prof. Rino’s [video tutorial](https://youtu.be/uLdMUMI9uqM?si=qjPnlpRGKkgeoIxl) of the procedure.
 
 ### Step 1: Install setup
 
