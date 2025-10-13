@@ -24,6 +24,8 @@ as explained in the relevant [Blender documentation](https://docs.blender.org/ma
 
 This is the **best and easiest** way to install BFDS.
 
+Here is a Prof. Rino’s [video tutorial](https://youtu.be/uLdMUMI9uqM?si=qjPnlpRGKkgeoIxl).
+
 ### Step 1: Install setup
 
 1. Open Blender and go to `Edit > Preferences`.
@@ -82,8 +84,6 @@ and download the most recent `bfds-x.x.x.zip` package on the right side of the p
 ### Step 4: Post-install setup
 
 Perform the [Post-install setup](#step-2-post-install-setup) of the previous paragraph.
-
-![](p/prefs-addons-bf-postinstall.png)
 
 BFDS is ready to use for creating and editing NIST FDS cases directly inside Blender.
 
