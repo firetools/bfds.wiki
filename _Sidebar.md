@@ -6,6 +6,7 @@
 * [Install and upgrade](Install)
 * [Obtain support](Support)
 * [Quickstart](Quickstart) :fire:
+* [Tutorials](Tutorials) :fire:
 
 ### Learn
 
