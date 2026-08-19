@@ -209,7 +209,7 @@ on how `Blender Materials` are used to set the boundary conditions for your FDS 
 
 ![](p/props-ma.png)
 
-## Step 4c: The Text Editor
+## Step 3d: The Text Editor
 
 The `Text Editor` is used to type in a text file containing namelists and comments,
 that BFDS directly attaches to the exported FDS case.

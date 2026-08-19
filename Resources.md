@@ -9,7 +9,7 @@ This wiki page lists additional resources.
 ## FDS
 
 * [FDS and Smokeview home page](https://pages.nist.gov/fds-smv/), [NIST](https://www.nist.gov/)
-* [FDS material data resources](https://support.thunderheadeng.com/pyrosim/data-references/), [Thunderhead EC, Inc.](https://www.thunderheadeng.com/)
+* [FDS material data resources](https://www.thunderheadeng.com/docs/latest/pyrosim/appendices/data-references/), [Thunderhead EC, Inc.](https://www.thunderheadeng.com/)
 
 ## Fire engineering tools
 

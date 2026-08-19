@@ -5,8 +5,7 @@ This wiki page describes how to set up your BFDS installation.
  * [Requirements](#requirements)
  * [Install from Blender Extensions portal](#install-from-blender-extensions-portal)
  * [Install from a file](#install-from-a-file)
- * [Upgrade from a file](#upgrade-from-a-file)
- * [Install a *development* version](#install-a-development-version)
+ * [Install and upgrade a *development* version](#install-and-upgrade-a-development-version)
 
 ## Requirements
 
@@ -15,7 +14,7 @@ First, take a look at the [Release notes](Release-notes) page to get the *requir
  * the target [NIST FDS](https://pages.nist.gov/fds-smv/) solver, other versions may fail to read the exported cases.
 
 Then, install the required version of [Blender](https://www.blender.org/) on your computer,
-as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/install/index.html).
+as explained in the relevant [Blender documentation](https://docs.blender.org/manual/en/latest/getting_started/installing/index.html).
 
 If you already have a previous version of the BlenderFDS add-on installed, you shall **remove it** to avoid any likely conflict.
 

@@ -9,7 +9,7 @@ Blender (thus BFDS) can import many different file formats.
 In general you can draw your building geometry in your preferred CAD tool
 and then import it to Blender for further treatment towards FDS exporting.
 
-There are many [natively supported formats](https://docs.blender.org/manual/en/latest/files/import_export.html).
+There are many [natively supported formats](https://docs.blender.org/manual/en/latest/files/import_export/index.html).
 
 [Other formats](https://extensions.blender.org/) are supported by extensions available from the Blender Extensions platform.
 

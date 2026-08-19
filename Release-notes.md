@@ -37,13 +37,13 @@ A new major release is out.
 #### Support for the new Blender Extensions framework
 
 * Project name change, from BlenderFDS to BFDS, due to Blender new project terms.
-* Support for the new https://extensions.blender.org/ platform. The BFDS code is currently [under review](https://extensions.blender.org/approval-queue/bfds/) of Blender developers for possible approval.
+* Support for the new [Blender Extensions](https://extensions.blender.org/) platform. BFDS was submitted for review and is now [available from the official extension repository](https://extensions.blender.org/add-ons/bfds/).
 
 #### New website: https://firetools.org
 
 #### Improved documentation:
 - [copy parameters](https://github.com/firetools/bfds/wiki/Copy-parameters),
-- [scripting](https://github.com/firetools/bfds/wiki/Scripting)
+- [scripting](Dev-Scripting)
 
 ***
 
@@ -127,7 +127,7 @@ A new **minor** release is out.
 
 #### New features for users:
 
-* As requested by the users, BlenderFDS now takes into account the Blender [View Layers](https://docs.blender.org/manual/en/latest/render/layers/layers.html) settings.
+* As requested by the users, BlenderFDS now takes into account the Blender [View Layers](https://docs.blender.org/manual/en/latest/render/layers/introduction.html) settings.
 Blender collections that are not enabled in the current view layer, and all the contained objects, are excluded from exporting.
 The user can set and export different geometric configurations from several `View layer` instances of the same `Scene`.
 
@@ -176,7 +176,7 @@ A new **major** BlenderFDS release is out, ported to the Blender 2.9x series:
 
 A new **minor** release is out. Even if `minor`, this release is **packed with new features**, developed during my six months visit at NIST as a guest researcher. A great *thank you* to all the friends there, it was an amazing stay both from a professional and personal point of view! And a lot of work is now laying ahead.
 
-This release was badly delayed by the [Morandi bridge collapse](https://www.nytimes.com/interactive/2018/09/06/world/europe/genoa-italy-bridge.html) in Genoa, Italy. The collapse caused 43 casualties, around 630  people evacuated from their homes, the disruption of the economic and transportation systems of the city. [We](http://www.vigilfuoco.it) are still very busy working on the recovery.
+This release was badly delayed by the [Morandi bridge collapse](https://www.nytimes.com/interactive/2018/09/06/world/europe/genoa-italy-bridge.html) in Genoa, Italy. The collapse caused 43 casualties, around 630  people evacuated from their homes, the disruption of the economic and transportation systems of the city. [We](https://www.vigilfuoco.it/) are still very busy working on the recovery.
 
 Now back to BlenderFDS.
 

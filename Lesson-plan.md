@@ -78,7 +78,7 @@ After sharing, ask for the student's approval of the rules.
 | :---: | :--- | :--- | :--- |
 | 0:00  | Introduction | Introduce yourself | The students quickly introduce themselves and why they choose to attend |
 |       | Objective | State the lesson objective, share the rules | Obtain approval |
-|       | Blender world | Present the [slides]() on Blender background and fundamentals, with short video, and the relevance of open source initiatives | Discuss: has anyone used Blender before? What applications with FDS? |
+|       | Blender world | Present the slides on Blender background and fundamentals, with short video, and the relevance of open source initiatives | Discuss: has anyone used Blender before? What applications with FDS? |
 | 15:00 | End |  | |
 
 ### Install BFDS, explore its UI (25 minutes)

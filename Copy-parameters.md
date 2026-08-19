@@ -5,7 +5,7 @@ FDS namelists and their parameters
 between Blender entities.
 
  * [Copy the FDS namelist](#copy-the-fds-namelist)
- * [Copy the FDS boundary condition](#copy-the-fds-boundary-condition)
+ * [Copy the FDS SURF boundary condition](#copy-the-fds-surf-boundary-condition)
  * [Copy the FDS case configuration](#copy-the-fds-case-configuration)
  * [Duplicate Blender entities](#duplicate-blender-entities)
 

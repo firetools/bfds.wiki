@@ -10,8 +10,8 @@ for serial and parallel runs.
  * [Split a `MESH`](#split-a-mesh)
  * [Multiply a `MESH`](#multiply-a-mesh)
  * [Multiply and split combined](#multiply-and-split-combined)
- * [Align `MESH` instances]()
- * [Parallel calculations]()
+ * [Align `MESH` instances](#align-mesh-instances)
+ * [Parallel calculations](#parallel-calculations)
 
 ## Define your computational domain
 

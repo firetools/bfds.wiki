@@ -47,7 +47,7 @@ to the required format.
 
 If you want to do more than just putting `Object` instances on the right spot on Earth,
 you probably need to take a look at the [qgis2fds plugin](https://github.com/firetools/qgis2fds)
-for [QGIS](http://www.qgis.org/), an open source and free geographical information system.
+for [QGIS](https://www.qgis.org/), an open source and free geographical information system.
 
 With qgis2fds you can import the digital elevation model (DEM) of your terrain, set its surface boundary conditions,
 prepare the `WIND` profiles, and much more.
