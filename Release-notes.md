@@ -12,7 +12,7 @@ None.
 
 | Tool | Required version |
 | :--- | ---: |
-| Blender | [5.2.0 or newer](https://www.blender.org/download/) |
+| Blender | [5.2.x LTS](https://www.blender.org/download/) |
 | FDS | [6.11.x](https://pages.nist.gov/fds-smv/) |
 
 ### What's new
@@ -27,7 +27,7 @@ BFDS 7.2 updates the add-on for Blender 5.2 and targets FDS 6.11.x.
 
 | Tool | Required version |
 | :--- | ---: |
-| Blender | [5.2.0 or newer](https://www.blender.org/download/) |
+| Blender | [5.2.x LTS](https://www.blender.org/download/) |
 | FDS | [6.11.x](https://pages.nist.gov/fds-smv/) |
 
 ### What's new
