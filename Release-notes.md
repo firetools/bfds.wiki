@@ -6,7 +6,22 @@ It also specifies the *required* software version for:
 
 ***
 
-## BFDS 7.2.0 (development)
+## BFDS dev branch
+
+None.
+
+| Tool | Required version |
+| :--- | ---: |
+| Blender | [5.2.0 or newer](https://www.blender.org/download/) |
+| FDS | [6.11.x](https://pages.nist.gov/fds-smv/) |
+
+### What's new
+
+* None
+
+***
+
+## 2026-08-19: [BFDS 7.2.0](https://github.com/firetools/bfds/releases/tag/v7.2.0)
 
 BFDS 7.2 updates the add-on for Blender 5.2 and targets FDS 6.11.x.
 
