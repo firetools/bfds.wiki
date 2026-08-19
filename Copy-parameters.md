@@ -1,4 +1,4 @@
-> :information_source: Updated to BFDS 7.0.x
+> :information_source: Updated to BFDS 7.2.x and Blender 5.2.x
 
 This wiki page explains how to copy
 FDS namelists and their parameters
@@ -55,4 +55,3 @@ The FDS case configuration and all related namelists are copied and applied to t
 
 Instead of copying the parameters from a reference Blender entity to an existing one,
 you can simply duplicate the reference entity: its FDS parameters will be copied automatically.
-

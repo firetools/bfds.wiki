@@ -1,4 +1,4 @@
-> :information_source: Updated to BFDS 7.0.x
+> :information_source: Updated to BFDS 7.2.x and Blender 5.2.x
 
 This wiki page explains how to set and link boundary conditions to the object geometries.
 
@@ -88,7 +88,7 @@ To prevent this, enable the `Fake User` shield in the `Material Property` tab.
 
 ![](p/props-ma-surf-fake_user.png)
 
-> See the following [page](https://docs.blender.org/manual/en/3.2/render/materials/assignment.html?highlight=material%20fake%20user#deleting-a-material) of the Blender manual for further details.
+> See the [Material Slots](https://docs.blender.org/manual/en/latest/render/materials/assignment.html) page of the Blender Manual for further details.
 
 
 ## Copying FDS parameters to a new boundary condition

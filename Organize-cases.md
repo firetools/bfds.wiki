@@ -113,7 +113,7 @@ After parenting, if you rotate the table, the chairs are rotated accordingly:
 
 ![](p/parenting/tandc_after_parent.png)
 
-> See the [Parenting](https://docs.blender.org/manual/en/2.93/scene_layout/object/editing/parent.html) page
+> See the [Parenting](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/parent.html) page
 > of the Blender Manual for a reference on parenting geometric entities.
 
 ## Set FDS case variations with view layers

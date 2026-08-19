@@ -29,10 +29,10 @@ Note that FDS is voxel-based. You will export watertight, axis-aligned volumes t
 ## Prerequisites
 
 The proposed workflow uses the following tools:
-- Blender 4.5+ (video used 4.5.3)
+- Blender 5.2.0 or newer (the video was recorded with Blender 4.5.3, so some menus may differ)
 - Bonsai (formerly BlenderBIM) — Blender extension for IFC import
-- BFDS 7+ add‑on — latest release
-- FDS 6+ installed and runnable from your machine
+- BFDS 7.2.x add-on
+- FDS 6.11.x installed and runnable from your machine
 
 All tools are open source and free to use.
 

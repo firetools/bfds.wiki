@@ -1,4 +1,4 @@
-> :information_source: Updated to BFDS 7.0.x
+> :information_source: Updated to BFDS 7.2.x and Blender 5.2.x
 
 This wiki page explains how to set and manage
 the FDS computational domain in BFDS
@@ -207,4 +207,3 @@ by cell quantity (colored boxes) and evenly distributing them over 4 processes.
 > In the same `FDS Case Config` panel you can also setup the number of `OpenMP Threads`,
 > that are going to be used when performing FDS computations from BFDS,
 > as described in the [Run FDS](run-fds) wiki page.
-

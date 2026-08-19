@@ -11,7 +11,7 @@ and then import it to Blender for further treatment towards FDS exporting.
 
 There are many [natively supported formats](https://docs.blender.org/manual/en/latest/files/import_export.html).
 
-[Other formats](https://docs.blender.org/manual/en/3.2/addons/import_export/index.html) are supported by official addons.
+[Other formats](https://extensions.blender.org/) are supported by extensions available from the Blender Extensions platform.
 
 Even more formats are supported by unofficial addons, developed as external projects (as BFDS), for example [Bonsai BIM IFC format for 3D architecture](https://bonsaibim.org/).
 

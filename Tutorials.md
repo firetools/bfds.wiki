@@ -1,5 +1,5 @@
 
-> :information_source: Updated to BFDS 7.0.x
+> :information_source: Updated to BFDS 7.2.x and Blender 5.2.x
 
 Here is a curated list of tutorials, created by [prof. Rino](https://www.lovreglio.info/).
 

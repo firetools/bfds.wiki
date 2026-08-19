@@ -6,6 +6,23 @@ It also specifies the *required* software version for:
 
 ***
 
+## BFDS 7.2.0 (development)
+
+BFDS 7.2 updates the add-on for Blender 5.2 and targets FDS 6.11.x.
+
+| Tool | Required version |
+| :--- | ---: |
+| Blender | [5.2.0 or newer](https://www.blender.org/download/) |
+| FDS | [6.11.x](https://pages.nist.gov/fds-smv/) |
+
+### What's new
+
+* Ported BFDS interface integrations and property handling to the Blender 5.2 API.
+* Updated the simplified 3D Viewport and Properties interfaces for Blender 5.2.
+* Added Blender 5.2 compatibility and regression tests.
+
+***
+
 ## 2025-09-25: [BFDS 7.0.0](https://github.com/firetools/bfds/releases/tag/v7.0.0)
 
 A new major release is out.

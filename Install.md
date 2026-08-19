@@ -1,4 +1,4 @@
-> :information_source: Updated to BFDS 7.0.x
+> :information_source: Updated to BFDS 7.2.x and Blender 5.2.x
 
 This wiki page describes how to set up your BFDS installation.
 
@@ -9,6 +9,8 @@ This wiki page describes how to set up your BFDS installation.
  * [Install a *development* version](#install-a-development-version)
 
 ## Requirements
+
+BFDS 7.2.x requires Blender 5.2.0 or newer and targets FDS 6.11.x.
 
 First, take a look at the [Release notes](Release-notes) page to get the *required* software versions for:
  * the [Blender application](https://www.blender.org/) hosting the BFDS add-on, other versions may not work;
@@ -110,4 +112,3 @@ Blender has a built-in shortcut to jump straight into the local add-ons folder. 
 
 > Beware that you need to be Git savvy to install a development version,
 > and that version could be unstable.
-
