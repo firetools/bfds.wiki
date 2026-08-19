@@ -10,8 +10,6 @@ This wiki page describes how to set up your BFDS installation.
 
 ## Requirements
 
-BFDS 7.2.x requires Blender 5.2.0 or newer and targets FDS 6.11.x.
-
 First, take a look at the [Release notes](Release-notes) page to get the *required* software versions for:
  * the [Blender application](https://www.blender.org/) hosting the BFDS add-on, other versions may not work;
  * the target [NIST FDS](https://pages.nist.gov/fds-smv/) solver, other versions may fail to read the exported cases.
