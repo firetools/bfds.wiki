@@ -1540,7 +1540,7 @@ of MESH namelists, conserving the cell size |
 | ---: | :--- |
 | **Label** | Other |
 | **Description** | Other namelist |
-| **FDS label** | `<property object at 0x148ae6d67600>` |
+| **FDS label** | Dynamic: `Object.bf_other_namelist` |
 | **Export property** | `Object.hide_render` |
 | **Linked parameters** | [OP_namelist_cls](#class-op_namelist_cls), [OP_other_namelist](#class-op_other_namelist), [OP_ID](#class-op_id), [OP_FYI](#class-op_fyi), [OP_SURF_ID](#class-op_surf_id), [OP_XB](#class-op_xb), [OP_XB_voxel_size](#class-op_xb_voxel_size), [OP_XB_center_voxels](#class-op_xb_center_voxels), [OP_XYZ](#class-op_xyz), [OP_PB](#class-op_pb), [OP_PBX](#class-op_pbx), [OP_PBY](#class-op_pby), [OP_PBZ](#class-op_pbz), [OP_ID_suffix](#class-op_id_suffix), [OP_other_MULT_ID](#class-op_other_mult_id), [OP_RGB_override](#class-op_rgb_override), [OP_COLOR_override](#class-op_color_override), [OP_TRANSPARENCY_override](#class-op_transparency_override), [OP_other](#class-op_other)
 
@@ -1583,7 +1583,6 @@ of MESH namelists, conserving the cell size |
 | **FDS label** | `ZONE` |
 | **Export property** | `Object.hide_render` |
 | **Linked parameters** | [OP_namelist_cls](#class-op_namelist_cls), [OP_ID](#class-op_id), [OP_FYI](#class-op_fyi), [OP_XYZ](#class-op_xyz), [OP_other](#class-op_other)
-
 
 
 
