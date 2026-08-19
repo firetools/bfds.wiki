@@ -20,7 +20,7 @@ The simpler `GEOM` namelist requires specific geometric parameters:
 
 There is also an alternative, more coincise formulation of the `GEOM` namelist
 that expresses that same geometric features in an external `.bingeom` binary file,
-linked by the `BINGEOM_FILE` parameter.
+linked by the `BINARY_FILE` parameter.
 
 Here are examples of both types:
 
@@ -32,7 +32,7 @@ Here are examples of both types:
 
 ```fortran
 &GEOM ID='Example' SURF_ID='S1','S2',...
-      BINGEOM_FILE='~/example.bingeom'
+      BINARY_FILE='~/example.bingeom'
       /
 ```
 

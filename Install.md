@@ -97,7 +97,7 @@ Beware that, in this case, BFDS is **not** automatically updated by Blender itse
 
 If you want to stay on the edge of development to test brand new features,
 instead of installing a stable release, you can clone
-the [`firetools/bfds` repository](https://github.com/firetools/bfds) on your computer.
+the `dev` branch of the [`firetools/bfds` repository](https://github.com/firetools/bfds) on your computer.
 
 Then link the `bfds/source` folder to your local Blender add-ons folder.
 The linked folder should be renamed from `source` to `bfds`.

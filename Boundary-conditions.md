@@ -51,7 +51,7 @@ add one or more `VENTs` over the appropriate faces.
 ## Setting the boundary conditions of `GEOM` namelists
 
 The `GEOM` geometric namelist extends the traditional box-shaped `OBST` obstacle
-to a free-form obstacle in the fluid domain, as explained in the [Geometries wiki page](Geometries).
+to a free-form obstacle in the fluid domain, as explained in the [complex geometries](complex-geometries) page.
 
 With `GEOM`, you can assign different boundary conditions to each face of the triangulated surface.
 The available boundary conditions are linked into the `GEOM` line by the `SURF_ID` parameter.
@@ -75,7 +75,7 @@ Here is an example of the exported FDS namelists:
 
 ```fortran
 &SURF ID='Burner bc' RGB=255,0,0 HRRPUA=500.0 /
-&GEOM ID='Example' SURF_ID='INERT','Burner bc' BINGEOM_FILE=... /
+&GEOM ID='Example' SURF_ID='INERT','Burner bc' BINARY_FILE=... /
 ```
 
 ## My `SURF` namelist disappeared!

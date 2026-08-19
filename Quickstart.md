@@ -112,9 +112,9 @@ In particular:
 
 | Panel | Description | Further details |
 | :--- | :--- | :--- |
-| `FDS Case Utils` | This panel offers general tools for your FDS case, as for running your FDS case or importing code snippets. | See the [Running FDS](running-fds) wiki page for the details. |
+| `FDS Case Utils` | This panel offers general tools for your FDS case, as for running your FDS case or importing code snippets. | See the [Running FDS](run-fds) wiki page for the details. |
 | `FDS Namelist Utils` | This panel offers tools for the selected `Blender Object` linked namelist. In the previous picture you see the panel for the `MESH` namelist. | |
-| `Remesh` | This panel collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist). | See the [Remesh](remesh) wiki page for the details. |
+| `Remesh` | This panel collects several tools used to fix malformed geometries and make them manifold (eg. the triangulated surfaces required by the `GEOM` namelist). | See the [Remesh](complex-geometries#the-remeshing-panel) wiki page for the details. |
 | `Geolocation` | This panel offers the tools for precise geographic positiong of objects on the calculation domain, an useful feature when dealing with terrains in wildfire simulation cases or fire smoke pollution dispersion studies. | See the [Geolocation](geolocation) wiki page for the details. |
 
 ## Step 3b: The Outliner editor
@@ -179,7 +179,7 @@ These namelists are called *geometric*, because they express their effect on a *
 such as a volume, face, point, or plane, by means of an FDS *geometric parameter*,
 for example: `XB`, `XYZ`, `PB`, `VERTS`, `FACES`.
 
-> See the [Geometries](Geometries) wiki page for the details on how `Blender Object` geometries are exported to the FDS case.
+> See the [simple geometries](simple-geometries) and [complex geometries](complex-geometries) wiki pages for the details on how `Blender Object` geometries can be exported to the FDS case entities.
 
 The panel changes depending on the parameters of the linked FDS namelist.
 The following picture shows the tab for an `OBST` namelist.

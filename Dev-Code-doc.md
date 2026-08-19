@@ -31,7 +31,11 @@ For example, from the Python console, you can obtain the current `Blender Scene`
 
 ```python
 import bpy
-bpy.context.scene.from_fds(context, f90_namelist="&TIME T_END=10. /")
+context = bpy.context
+context.scene.from_fds(
+    context,
+    f90_namelists="&TIME T_END=10. /",
+)
 ```
 
 ### Blender Object
